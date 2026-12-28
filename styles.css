@@ -51,3 +51,16 @@
  .promise-image{width:100%;aspect-ratio:1.08;max-height:none}
 }
 @media(max-width:420px){.hero-visual{aspect-ratio:1.02}.gallery{aspect-ratio:1.02}.gallery-caption span:last-child{display:none}}
+
+
+/* Keep the hero and navigation in a readable measure on very wide/zoomed-out viewports. */
+main{width:100%;max-width:1600px;margin-inline:auto}
+.header{width:calc(100% - clamp(30px,8vw,128px));max-width:1600px;height:72px;margin:14px auto 0;padding:0 14px 0 25px;border:1px solid rgba(37,40,33,.12);border-radius:999px;background:rgba(247,245,239,.96)}
+.header .nav{gap:clamp(14px,1.8vw,28px)}
+.header .nav a,.header .phone{white-space:nowrap}
+@media(max-width:1050px){.header{width:calc(100% - 8%);margin-top:12px}.header .nav{gap:0}}
+@media(max-width:760px){
+ .header{width:calc(100% - 28px);height:58px;margin-top:8px;padding:0 9px 0 17px}
+ .header .nav{top:calc(100% + 7px);left:0;right:0;padding:8px 18px 14px;border:1px solid var(--line);border-radius:18px;box-shadow:0 12px 30px rgba(37,40,33,.07)}
+ .header-actions{gap:8px}
+}
